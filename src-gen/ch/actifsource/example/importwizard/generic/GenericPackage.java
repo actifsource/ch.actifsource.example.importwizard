@@ -28,4 +28,4 @@ public class GenericPackage {
   }
   
 }
-/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.importwizard.generic,yzc6ifYSstWCsbdR9lcxu1nY87A=] */
+/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.importwizard.generic,dZ4DpzEuZ+qLVoHowSS4Fy6wqZY=] */
