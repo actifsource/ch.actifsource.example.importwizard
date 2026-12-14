@@ -24,6 +24,10 @@ public class ParameterLine extends DynamicResource implements IParameterLine {
     super(IParameterLine.TYPE_ID);
   }
   
+  public ParameterLine(ch.actifsource.core.Resource resource) {
+    super(resource, IParameterLine.TYPE_ID);
+  }
+  
   public ParameterLine(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IParameterLine.TYPE_ID);
   }
@@ -71,4 +75,4 @@ public class ParameterLine extends DynamicResource implements IParameterLine {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,45fce631-991b-11ea-8568-8df113ebd62f,NyOa0zxfljHjgI0T0RzZ7G3cWh4=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,45fce631-991b-11ea-8568-8df113ebd62f,Ja6aQCDOL+8HV3TWF0nBoPAYP+Y=] */

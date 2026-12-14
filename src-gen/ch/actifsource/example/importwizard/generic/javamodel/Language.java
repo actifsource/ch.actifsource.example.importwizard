@@ -24,6 +24,10 @@ public class Language extends DynamicResource implements ILanguage {
     super(ILanguage.TYPE_ID);
   }
   
+  public Language(ch.actifsource.core.Resource resource) {
+    super(resource, ILanguage.TYPE_ID);
+  }
+  
   public Language(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, ILanguage.TYPE_ID);
   }
@@ -78,4 +82,4 @@ public class Language extends DynamicResource implements ILanguage {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,45fce62e-991b-11ea-8568-8df113ebd62f,2gQ6sFHyZT8NCiQwT4EATUqP3Iw=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,45fce62e-991b-11ea-8568-8df113ebd62f,JVKvbAFrsx97kBy+yqsVY2trcds=] */
